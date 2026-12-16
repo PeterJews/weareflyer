@@ -1,0 +1,11 @@
+gs-loc.apple.com
+apple.com
+akadns.net
+akamai.net
+edgekey.net
+apple-dns.net
+aaplimg.com
+mzstatic.com
+icloud.com
+iphone-service.com
+bluedot.is.autonavi.com

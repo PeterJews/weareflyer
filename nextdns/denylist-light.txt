@@ -1,0 +1,6 @@
+gs-loc.apple.com
+gs-loc-cn.apple.com
+bluedot.is.autonavi.com
+gs-loc.ls-apple.com.akadns.net
+gs-loc-new.ls-apple.com.akadns.net
+gs-loc-cn.ls-apple.com.akadns.net

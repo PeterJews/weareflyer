@@ -1,0 +1,50 @@
+{
+  "description": "Pokémon GO teleport cooldown by distance (community estimates, not official). Wait this long after a jump before you catch, spin or battle.",
+  "unit": {
+    "distance": "km",
+    "wait": "minutes"
+  },
+  "rows": [
+    {
+      "distance_km": 1,
+      "wait_min": 1
+    },
+    {
+      "distance_km": 5,
+      "wait_min": 2
+    },
+    {
+      "distance_km": 10,
+      "wait_min": 8
+    },
+    {
+      "distance_km": 25,
+      "wait_min": 15
+    },
+    {
+      "distance_km": 50,
+      "wait_min": 25
+    },
+    {
+      "distance_km": 100,
+      "wait_min": 35
+    },
+    {
+      "distance_km": 250,
+      "wait_min": 45
+    },
+    {
+      "distance_km": 500,
+      "wait_min": 65
+    },
+    {
+      "distance_km": 1000,
+      "wait_min": 100
+    },
+    {
+      "distance_km": 1500,
+      "wait_min": 120
+    }
+  ],
+  "note": "1500 means 1500 km or more."
+}

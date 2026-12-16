@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: App help (Discord)
+    url: https://discord.gg/kWRRspduz7
+    about: Setup help, VIP and account questions.
+  - name: Location not changing? Troubleshooting guide
+    url: https://weareflyer.com/fix-location
+    about: Fixes by symptom, including NextDNS setup.
