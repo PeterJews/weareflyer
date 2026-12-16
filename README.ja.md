@@ -24,7 +24,7 @@ iPhone のゲームとパソコンの WeAreFlyer を並べて録画したもの�
 <table>
   <tr>
     <td align="center" width="33%"><img src="https://dl.weareflyer.com/site/github/2026-12/teleport.gif" width="220" alt="ポケモンGO テレポート"><br>テレポート</td>
-    <td align="center" width="33%"><img src="https://dl.weareflyer.com/site/github/2026-12/goplus.gif" width="220" alt="仮想 GOプラス"><br>仮想 GOプラス</td>
+    <td align="center" width="33%"><img src="https://dl.weareflyer.com/site/github/2026-12/goplus-v2.gif" width="220" alt="仮想 GOプラス"><br>仮想 GOプラス</td>
     <td align="center" width="33%"><img src="https://dl.weareflyer.com/site/github/2026-12/routes-joystick.gif" width="220" alt="ルートとジョイスティック"><br>ルートとジョイスティック</td>
   </tr>
 </table>

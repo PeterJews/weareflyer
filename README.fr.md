@@ -24,7 +24,7 @@ Enregistrements du jeu sur un iPhone à côté de WeAreFlyer sur un ordinateur.
 <table>
   <tr>
     <td align="center" width="33%"><img src="https://dl.weareflyer.com/site/github/2026-12/teleport.gif" width="220" alt="Téléportation Pokémon GO"><br>Téléportation</td>
-    <td align="center" width="33%"><img src="https://dl.weareflyer.com/site/github/2026-12/goplus.gif" width="220" alt="GO Plus virtuel"><br>GO Plus virtuel</td>
+    <td align="center" width="33%"><img src="https://dl.weareflyer.com/site/github/2026-12/goplus-v2.gif" width="220" alt="GO Plus virtuel"><br>GO Plus virtuel</td>
     <td align="center" width="33%"><img src="https://dl.weareflyer.com/site/github/2026-12/routes-joystick.gif" width="220" alt="Itinéraires et joystick"><br>Itinéraires et joystick</td>
   </tr>
 </table>

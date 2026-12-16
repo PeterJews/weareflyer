@@ -24,7 +24,7 @@ iPhone 上的游戏和电脑上的 WeAreFlyer 同步录屏。
 <table>
   <tr>
     <td align="center" width="33%"><img src="https://dl.weareflyer.com/site/github/2026-12/teleport.gif" width="220" alt="宝可梦 GO 瞬移"><br>瞬移</td>
-    <td align="center" width="33%"><img src="https://dl.weareflyer.com/site/github/2026-12/goplus.gif" width="220" alt="虚拟 GO Plus"><br>虚拟 GO Plus</td>
+    <td align="center" width="33%"><img src="https://dl.weareflyer.com/site/github/2026-12/goplus-v2.gif" width="220" alt="虚拟 GO Plus"><br>虚拟 GO Plus</td>
     <td align="center" width="33%"><img src="https://dl.weareflyer.com/site/github/2026-12/routes-joystick.gif" width="220" alt="路线和摇杆"><br>路线和摇杆</td>
   </tr>
 </table>

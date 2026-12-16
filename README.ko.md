@@ -24,7 +24,7 @@ iPhone의 게임과 컴퓨터의 WeAreFlyer를 나란히 녹화했어요.
 <table>
   <tr>
     <td align="center" width="33%"><img src="https://dl.weareflyer.com/site/github/2026-12/teleport.gif" width="220" alt="포켓몬 GO 순간이동"><br>순간이동</td>
-    <td align="center" width="33%"><img src="https://dl.weareflyer.com/site/github/2026-12/goplus.gif" width="220" alt="가상 GO Plus"><br>가상 GO Plus</td>
+    <td align="center" width="33%"><img src="https://dl.weareflyer.com/site/github/2026-12/goplus-v2.gif" width="220" alt="가상 GO Plus"><br>가상 GO Plus</td>
     <td align="center" width="33%"><img src="https://dl.weareflyer.com/site/github/2026-12/routes-joystick.gif" width="220" alt="경로와 조이스틱"><br>경로와 조이스틱</td>
   </tr>
 </table>
